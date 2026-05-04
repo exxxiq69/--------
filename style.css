@@ -1,0 +1,11 @@
+#page1 {
+    background-image: url('background-images/11.jpg');
+    height: 100vh;
+
+}
+
+#page1 header {
+    display: flex;
+    height: 10vh;
+    width: 100%;
+}
