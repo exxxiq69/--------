@@ -1,3 +1,18 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    line-height: 34px;
+
+}
+
+h1 {
+    font-size: 62px;
+    line-height: 100%;
+    font-family: 'Archangelsk', sans-serif;
+}
+
 .container{
     display: flex;
     flex-direction: column;
@@ -8,7 +23,7 @@
 
 }
 
-#page1 {
+/* #page1 {
     background-image: url('background-images/11.jpg');
     height: 100vh;
     width: 100vw; /* или 100%, чтобы не было лишнего скролла */
@@ -22,9 +37,9 @@
 }
 
 
-#page1 header {
+/* #page1 header {
     display: flex;
     height: 10vh;
     width: 100%;
-    justify-content: space-between;
-}
+    justify-content: space-between; */
+} */
